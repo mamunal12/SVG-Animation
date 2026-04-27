@@ -1,0 +1,5 @@
+{
+  "name": "SVG Animator AI",
+  "description": "Generate and animate SVGs using AI with live preview and export options.",
+  "requestFramePermissions": []
+}
